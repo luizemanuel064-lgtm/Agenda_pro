@@ -1,5 +1,8 @@
 # AgendaPro
 
+**Aluno:** Luiz Emanoel da Silva Freitas  
+**Número:** 29 
+
 Aplicação web para organizar contatos pessoais e profissionais em uma agenda simples e visual. Cada contato pode ter telefone, e-mail, categoria, observações e foto.
 
 > **Escopo:** o AgendaPro gerencia contatos; não é um calendário de compromissos ou agendamentos.
@@ -38,7 +41,7 @@ Antes de começar, instale:
 ### 1. Clone o repositório
 
 ```bash
-git clone https://github.com/luizemanuel064-lgtm/Agenda_pro.git
+git clone [https://github.com/luizemanuel064-lgtm/Agenda_pro.git](https://github.com/luizemanuel064-lgtm/Agenda_pro.git)
 cd Agenda_pro
 ```
 
@@ -65,7 +68,7 @@ New-Item -ItemType File -Path database/database.sqlite -Force
 
 Confira no `.env` se o banco está configurado para SQLite:
 
-```dotenv
+```env
 DB_CONNECTION=sqlite
 ```
 
@@ -94,10 +97,10 @@ php artisan db:seed
 O seeder cria ou atualiza esta conta:
 
 | E-mail | Senha |
-|---|---|
+| :--- | :--- |
 | `admin@admin.com` | `admin123` |
 
-**Importante:** essas credenciais são somente para desenvolvimento local. Troque a senha antes de disponibilizar a aplicação e não execute esse seeder em produção sem antes alterar as credenciais em `database/seeders/AdminSeeder.php` — executar o seeder novamente redefine a senha para o valor configurado nele.
+> **Importante:** essas credenciais são somente para desenvolvimento local. Troque a senha antes de disponibilizar a aplicação e não execute esse seeder em produção sem antes alterar as credenciais em `database/seeders/AdminSeeder.php` — executar o seeder novamente redefine a senha para o valor configurado nele.
 
 ### 6. Inicie a aplicação
 
@@ -169,4 +172,4 @@ As opções de ambiente ficam no arquivo `.env`, que não deve ser enviado ao Gi
 
 ## Contribuições
 
-Contribuições são bem-vindas. Abra uma *issue* para relatar problemas ou sugerir melhorias; para contribuir com código, envie um *pull request* descrevendo as alterações.
+Contribuições são bem-vindas. Abra uma issue para relatar problemas ou sugerir melhorias; para contribuir com código, envie um pull request descrevendo as alterações.
